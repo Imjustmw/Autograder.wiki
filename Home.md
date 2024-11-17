@@ -6,7 +6,7 @@ Team Members - Jonathan Joseph \
              - Matthew Roodal - 816024135 \
              - Joshua Weekes - 816032626 \
              - Naomi Dookeran - 816026826 \
-             - Aarti Jessica Sirju - 816035928 \
+             - Aarti Jessica Sirju - 816035928 
 
 ******Project Scope******
 
@@ -17,7 +17,7 @@ The system must: \
     - Accept a ZIP file containing one or more .java files.\
     - Evaluate the correctness of the code based on predefined test cases from the assignment specification.\
     - Produce a PDF report with the results of test cases (pass/fail) and provide feedback where necessary.\
-    - Calculate and present an overall score for the submission based on the test results.\
+    - Calculate and present an overall score for the submission based on the test results.
     
 The solution must:\
     - Be implemented in Java.\
