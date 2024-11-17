@@ -9,6 +9,7 @@ Team Members - Jonathan Joseph \
              - Aarti Jessica Sirju - 816035928 \
 
 ******Project Scope******
+
 Autograder for Object-Oriented Programming Assignments (JAVA only).
 The project focuses on designing, developing an automated judging/grading system that can be utilized to grade and mark assignments
 from Object Oriented Programming. \
@@ -26,7 +27,7 @@ The solution must:\
     - Be packaged as a Maven project.\
 
 
-****** DESIGN******
+******DESIGN******
 
 ****Design Patterns Used:****
 **Factory Method:**
