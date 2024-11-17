@@ -24,7 +24,7 @@ The solution must:\
     - Include at least three design patterns (excluding Singleton).\
     - Conform to SOLID design principles.\
     - Be evaluated using a test suite.\
-    - Be packaged as a Maven project.\
+    - Be packaged as a Maven project.
 
 
 ******DESIGN******
