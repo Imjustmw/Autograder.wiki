@@ -8,7 +8,7 @@ Team Members - Jonathan Joseph \
              - Naomi Dookeran - 816026826 \
              - Aarti Jessica Sirju - 816035928 
 
-******Project Scope******
+****Project Scope****
 
 Autograder for Object-Oriented Programming Assignments (JAVA only).
 The project focuses on designing, developing an automated judging/grading system that can be utilized to grade and mark assignments
