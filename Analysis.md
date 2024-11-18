@@ -1,6 +1,5 @@
-Major Requirements:
 
-Use Cases- 
+#Use Cases 
 Title:
 Actor:
 Scenario:
