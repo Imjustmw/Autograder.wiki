@@ -11,8 +11,10 @@ feedback where relevant, and an overall score for the submission.
 
 ## Use Cases 
 * _Title:_ **Grading Projects Successful**
-<br>_Actor(s):_  OOP1 Student
-<br>_Description:_ 
+<br>_Actor(s):_   OOP1 Student
+
+<br>_Description:_ Student provides the zip file required and the system accepts it and extracts the submissions. The system then processes the java files and based on the assignment's requirements they will receive a pdf which will break down their marks and results. 
+
 
 * _Title:_ **Test Case Failure**
 <br>_Actor(s):_ 
