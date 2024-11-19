@@ -8,7 +8,7 @@ Team Members - Jonathan Joseph \
              - Naomi Dookeran - 816026826 \
              - Aarti Jessica Sirju - 816035928 
 
-****Project Scope****
+## Project Scope
 
 Autograder for Object-Oriented Programming Assignments (JAVA only).
 The project focuses on designing, developing an automated judging/grading system that can be utilized to grade and mark assignments
@@ -27,7 +27,7 @@ The solution must:\
     - Be packaged as a Maven project.
 
 
-******DESIGN******
+## DESIGN
 
 ****Design Patterns Used:****
 **Factory Method:**
@@ -50,7 +50,7 @@ Distinguishes similar classes that only differ in the way they execute some beha
 Isolates the business logic of a class from its implementation details.
 
 
-****Conformance to SOLID Design Principles:****
+## Conformance to SOLID Design Principles
 _**Single Responsibility Principle:**_
 A class should have only one reason to change, meaning it should focus on one responsibility or functionality.
 Break down the system into small, cohesive classes, each handling a specific responsibility.
