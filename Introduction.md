@@ -30,31 +30,7 @@ The solution must:\
     - Be packaged as a Maven project.
 
 
-## Conformance to SOLID Design Principles
-_**Single Responsibility Principle:**_
-A class should have only one reason to change, meaning it should focus on one responsibility or functionality.
-Break down the system into small, cohesive classes, each handling a specific responsibility.
-Avoid mixing concerns like data handling, business logic, and presentation in a single class.
 
-_**Open/ Closed Principle:**_
-Classes should be open for extension but closed for modification.
-Design using interfaces and abstract classes so functionality can be extended without altering existing code.
-Use polymorphism to allow different behaviors to be plugged in dynamically, adhering to existing contracts.
-
-_**Liskov Substitution Principle:**_
-Subtypes must be substitutable for their base types without altering the correctness of the program.
-Ensure derived classes honor the behavior and constraints of their base class.
-Avoid overriding base class methods in a way that changes expected behavior.
-
-_**Interface Segregation Principle:**_
-A class should not be forced to implement interfaces it does not use.
-Break large interfaces into smaller, more focused ones.
-Ensure each interface represents a single functionality, allowing classes to implement only what they need.
-
-_**Dependency Inversion Principle:**_
-High-level modules should not depend on low-level modules; both should depend on abstractions.
-Use dependency injection to pass dependencies via constructors or setters.
-Depend on interfaces or abstract classes rather than concrete implementations to promote flexibility.
 
 
 
