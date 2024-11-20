@@ -20,7 +20,24 @@ Differentiates variants of an algorithm within an object and is able to switch f
 Distinguishes similar classes that only differ in the way they execute some behavior. 
 Isolates the business logic of a class from its implementation details.
 
-Benefits of Design Patterns Chosen:
+**Benefits of Design Patterns Chosen:**
+- Creational Pattern - Factory Method 
+1. Adheres to Open Closed Principle
+2. Provides a easy to maintain code infrastructure and provides flexibility
+
+
+-Template Method
+1. Code Reuse 
+2. Consistency
+3. Easy to extend and add new behaviours 
+4. Easy to maintain and debug since all the logic is in one place
+
+- Strategy Method 
+1. Provides Flexibility
+2. Adheres and promotes the Open Closed Principle
+3. Each algorithm is self contained
+4. Reduces Complexity 
+
 
 
 
