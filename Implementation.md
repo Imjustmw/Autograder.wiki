@@ -9,7 +9,7 @@
 
 3. Click the App.java file.
 
-4. Select Run
+4. Select Run.
 
 
 ## Setup Requirements
