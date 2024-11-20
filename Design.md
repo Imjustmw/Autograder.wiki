@@ -26,7 +26,7 @@ Isolates the business logic of a class from its implementation details.
 2. Provides a easy to maintain code infrastructure and provides flexibility
 
 
--Template Method
+- Template Method
 1. Code Reuse 
 2. Consistency
 3. Easy to extend and add new behaviours 
