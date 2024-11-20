@@ -20,6 +20,7 @@ Differentiates variants of an algorithm within an object and is able to switch f
 Distinguishes similar classes that only differ in the way they execute some behavior. 
 Isolates the business logic of a class from its implementation details.
 
+Benefits of Design Patterns Chosen:
 
 
 
@@ -48,6 +49,18 @@ _**Dependency Inversion Principle:**_
 High-level modules should not depend on low-level modules; both should depend on abstractions.
 Use dependency injection to pass dependencies via constructors or setters.
 Depend on interfaces or abstract classes rather than concrete implementations to promote flexibility.
+
+When considering all SOLID principles, the code written for our assessment was designed to not violate any of the principles. 
+To ensure Single Responsibility Principle, in our soltuion, each class was designed for one specific purpose and was not overloaded
+with multiple responsibilites. For Open-Closed principle, this was achieved by utilizing abstractions with interfaces, like the Strategy Interface
+which was implemented in the code solution. 
+To obey Liskov's Substitution Principle, abstractions were also used to ensure subclasses could be used interchangeably 
+alongside their parent classes. It was ensured that subclasses were not designed to override methods that could potentially cause the parent's 
+expected behaviour to change. 
+Interface Segregation Principle was adhered to by the solution by ensuring that no classes were forced to use interfaces it did not need 
+or use. The Strategy interface was used as it encompasses specific behaviours that are all independent of each other as well. 
+The Dependency Inversion principle was also followed with the use and implementation of abstractions throughout the code solution as well. 
+
 
 
 
