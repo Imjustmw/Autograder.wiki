@@ -1,4 +1,9 @@
 ## How To Run
+To run this project open Visual Studio Code
+
+
+
+
 
 ## Setup Requirements
 * Java must be installed
