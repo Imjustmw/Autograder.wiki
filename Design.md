@@ -1,4 +1,5 @@
 ## Design Patterns Used
+* Factory Method
 
 
 
