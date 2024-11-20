@@ -7,6 +7,8 @@ the correctness of the program code based on an assignment specification.
 feedback where relevant, and an overall score for the submission.
 
 
+## Target Students
+Students that are enrolled in Object Oriented Programming 1
 
 
 ## Use Cases 
@@ -22,9 +24,6 @@ feedback where relevant, and an overall score for the submission.
 
 * _Title:_ **Project Does Not Compile**
 <br>_Actor(s):_  OOP1 Student
-<br>_Description:_ 
+<br>_Description:_  Student will provide the zip files and wait for the system to extract and process the java files. The system will run and return a blank pdf and a notification that the files did not compile
 
 
-
-## Target Students
-Students that are enrolled in Object Oriented Programming 1
