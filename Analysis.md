@@ -17,11 +17,11 @@ feedback where relevant, and an overall score for the submission.
 
 
 * _Title:_ **Test Case Failure**
-<br>_Actor(s):_ 
-<br>_Description:_ 
+<br>_Actor(s):_  OOP1 Student
+<br>_Description:_ Student will provide the zip files and wait for the system to extract and process the java files. The system will use the test cases to compare what the student did wrong and produce a pdf outlining what was did incorrectly, which test case it failed and why it failed. 
 
 * _Title:_ **Project Does Not Compile**
-<br>_Actor(s):_ 
+<br>_Actor(s):_  OOP1 Student
 <br>_Description:_ 
 
 
