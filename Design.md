@@ -11,7 +11,7 @@ Behavioural Design Pattern
 Defines the skeleton of an algorithm in the superclass but lets subclasses override specific steps of the algorithm without changing its structure.
 Used to let clients extend only particular steps of an algorithm, but not the whole algorithm or its structure.
 Used when there are classes that contain almost identical algorithms with some minor differences.
-Example from code: 
+Example from code: AssignmentTest, App, GradingStrategy and AssignmentTestFactory.
 
 **Strategy Method:**
 Behavioral Design Pattern
