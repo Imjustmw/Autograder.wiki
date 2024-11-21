@@ -81,5 +81,6 @@ The Dependency Inversion principle was also followed with the use and implementa
 
 
 
-## Class Diagram
-![](https://cdn.discordapp.com/attachments/765429352325316648/1308971389394489485/Screenshot_2.png?ex=673fe21a&is=673e909a&hm=f8fa5af4385e19b708661667c41979b66097f018eb48088eafff5fff6ca058d0&)
+## Class Di
+[UML class (1).pdf](https://github.com/user-attachments/files/17848757/UML.class.1.pdf)
+agram
