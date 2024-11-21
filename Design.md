@@ -82,4 +82,4 @@ The Dependency Inversion principle was also followed with the use and implementa
 
 
 ## Class Diagram
-![naomi just finish this pls](https://cdn.discordapp.com/attachments/765429352325316648/1308643578536529971/Screenshot_1.png?ex=673eb0ce&is=673d5f4e&hm=7f64da24d319a58f058eb5a97347b1cdd6a4bfa49cdb83cc484d98ba7885ae24&)
+![](https://cdn.discordapp.com/attachments/765429352325316648/1308971389394489485/Screenshot_2.png?ex=673fe21a&is=673e909a&hm=f8fa5af4385e19b708661667c41979b66097f018eb48088eafff5fff6ca058d0&)
