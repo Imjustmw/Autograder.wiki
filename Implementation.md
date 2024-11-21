@@ -11,6 +11,12 @@
 
 4. Select Run.
 
+5. You will be prompted to enter the the source path of where the files are located.
+
+6. After you will be prompted to enter the destination folder of the files.
+
+7. Then the system will run and in your destination folder you will see the pdf with the results.
+
 
 ## Setup Requirements
 * Java must be installed
